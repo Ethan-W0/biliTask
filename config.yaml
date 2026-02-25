@@ -1,0 +1,7 @@
+# B站大会员每日经验领取配置
+
+# 用户ID (从Cookie中获取的 DedeUserID 值)
+mid: ""
+
+# SESSDATA (维持登录态的核心凭证)
+sessdata: ""
